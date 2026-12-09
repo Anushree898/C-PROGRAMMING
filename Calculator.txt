@@ -1,0 +1,44 @@
+#include <stdio.h>
+#include <math.h>
+int main() {
+    int pass,user_pass;
+    pass ==123;
+    printf("enter your password:");
+    scanf("%d",&pass);
+    if(pass==123){
+    printf("enter two numbers:");
+    int num1,num2,choice;
+    float result=0;
+    scanf("%d %d",&num1,&num2);
+    printf("\n press 1 for additon");
+    printf("\n press 2 for subtration");
+    printf("\n press 3 for multiplication");
+    printf("\n press 4 for division");
+    printf("\n enter your choice:");
+    scanf("%d",&choice);
+    if(choice==1){
+       result=num1+num2;
+    printf("result: %f",result);
+    }
+    else if(choice==2)
+        {
+    result=num1-num2;
+    printf("result: %f",result);
+}
+    else if(choice==3){
+     result=num1*num2;
+    printf("result:%f",result);
+    }
+    else if(choice==4){
+        result=num1/num2;
+        printf("result:%f",result);
+    }
+    else
+    {
+        printf("invalid choice");
+    }
+    }
+    else{
+        printf("invalid pass word");
+    }
+}
